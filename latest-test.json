@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "windows": "https://github.com/renatorocha0934/RAToolsrelease/releases/download/v2.0/RATools-Windows.zip",
-  "sha256": "45a9ae33814032743ef130169e7b0bf951f090d90509ef690c940c645cc5d59c",
+  "version": "2.3",
+  "windows": "https://github.com/renatorocha0934/RAToolsrelease/releases/download/v2.3/RATools-Windows.zip",
+  "sha256": "2110c3b4aaa237f822f251cd904d98820d8d1778f64b30e6a6964a45cba75835",
   "notes": "System and performance improvements."
 }
